@@ -1,0 +1,11 @@
+let arr = [1, 2, 3, 4];
+console.log(arr.map(x => x * 2).join("-"));
+console.log(arr.filter(x => x % 2 === 0).join(","));
+console.log(arr.reduce((a, b) => a + b, 0));
+console.log(arr.find(x => x > 2));
+console.log(arr.some(x => x === 3));
+console.log(arr.every(x => x > 0));
+let s = " Hello World ";
+console.log(s.trim().toLowerCase().replace("world", "JS"));
+let obj = {name: "Ashu", score: 10};
+console.log(obj.name + " " + obj.score);
